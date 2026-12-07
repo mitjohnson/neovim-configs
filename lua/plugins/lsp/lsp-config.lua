@@ -7,23 +7,26 @@ return {
   dependencies = {
     { 'hrsh7th/cmp-nvim-lsp' },
     { 'antosha417/nvim-lsp-file-operations', config = true },
+    { 'williamboman/mason.nvim', opts = {} },
     {
-      'williamboman/mason.nvim',
+      'mason-org/mason-lspconfig.nvim',
+      dependencies = { 'williamboman/mason.nvim' },
       opts = {
+        -- Servers are enabled below, from plugins/lsp/servers
+        automatic_enable = false,
         ensure_installed = {
-          'html',
-          'emmet_language_server',
-          'cssls',
+          'ansiblels',
           'bashls',
-          'pylsp',
-          'vimls',
-          'lua_ls',
+          'cssls',
+          'emmet_language_server',
           'eslint',
-          'ts_ls',
-          'vue_ls',
-        },
-        version = {
-          ['vue-language-server'] = 'v2.2.8',
+          'gopls@v0.23.0', -- newest release that builds with Go 1.26
+          'html',
+          'lua_ls',
+          'pylsp',
+          'tsc',
+          'vimls',
+          'vue_ls@2.2.8',
         },
       },
     },
