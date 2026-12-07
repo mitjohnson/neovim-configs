@@ -6,6 +6,7 @@ return {
   opts = {
     spec = {
       -- group labels
+      { '<leader>a', group = 'AI/Claude' },
       { '<leader>g', group = 'Git' },
       { '<leader>go', group = 'Octo' },
       { '<leader>f', group = 'Find' },

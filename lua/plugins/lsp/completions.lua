@@ -1,5 +1,4 @@
 ---@module 'nvim-cmp'
----@module 'copilot_cmp'
 
 return {
   {
@@ -12,7 +11,6 @@ return {
       'L3MON4D3/LuaSnip',
       'saadparwaiz1/cmp_luasnip',
       'rafamadriz/friendly-snippets',
-      { 'zbirenbaum/copilot-cmp', config = true },
     },
     config = function()
       local cmp = require('cmp')
@@ -45,7 +43,6 @@ return {
         sources = cmp.config.sources({
           { name = 'nvim_lsp' },
           { name = 'luasnip' },
-          { name = 'copilot' },
         }, {
           { name = 'buffer' },
           { name = 'path' },
